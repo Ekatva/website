@@ -29,7 +29,7 @@ PRODUCTS = {
     "reticle": ("Reticle", "Observability", "Unified logs, traces and metrics.",                 True),
     "galaxy":  ("Galaxy",  "Distribution",  "A universal multiplatform app store.",              True),
 }
-HOME_HEADLINE = "Software that keeps people in control."
+HOME_HEADLINE = "Software centered on you."
 HOME_LINE = "Health, identity, communication, observability and app distribution."
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600"
@@ -47,6 +47,7 @@ body {
 .logo { height: 56px; width: auto; display: block; align-self: flex-start; }
 .main { display: flex; align-items: center; justify-content: space-between; gap: 48px; }
 .text { max-width: 760px; }
+.home .text { max-width: 1040px; }
 .meta { display: flex; align-items: center; gap: 16px; margin-bottom: 22px;
   font-size: 22px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #A8461B; }
 .pill { border: 2px solid currentColor; border-radius: 999px; padding: 4px 14px;
