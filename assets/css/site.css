@@ -1,16 +1,18 @@
 /* Ekatva site styles. Shared by every page. No build step. */
 
 :root {
-  --bg: #FAF9F5;
-  --text: #141413;
-  --muted: #5E5D59;
-  --band: #F0EEE6;
+  /* Colours follow the Ekatva logo: navy #14142B, orange #E8743B, off-white #F6F5F2 */
+  --bg: #F6F5F2;
+  --text: #14142B;
+  --muted: #5B5A66;
+  --band: #EEECE6;
   --line: #DEDBD1;
-  --accent: #2F5D50;        /* Ekatva deep green */
-  --accent-light: #A8CFBF;  /* accent on dark backgrounds */
-  --dark: #141413;
-  --dark-text: #C9C7BE;
-  --dark-muted: #9A988F;
+  --brand: #E8743B;         /* logo orange: large decorative art only (2.7:1 on --bg) */
+  --accent: #A8461B;        /* darker logo orange for text, links and labels (5:1+) */
+  --accent-light: #F0915F;  /* accent on dark backgrounds */
+  --dark: #14142B;
+  --dark-text: #CFCED6;
+  --dark-muted: #A3A2AE;
 
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -112,15 +114,8 @@ a:hover { text-decoration-thickness: 2px; }
   gap: 1rem;
 }
 
-.wordmark {
-  font-family: var(--serif);
-  font-size: 1.6rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--text);
-  text-decoration: none;
-}
-.wordmark:hover { color: var(--accent); }
+.wordmark { display: inline-flex; align-items: center; text-decoration: none; }
+.wordmark img { display: block; height: 34px; width: auto; }
 
 .nav-toggle {
   display: none;
@@ -338,7 +333,7 @@ a:hover { text-decoration-thickness: 2px; }
   align-items: flex-start;
   gap: 2rem;
 }
-.page-hero .icon { width: clamp(64px, 10vw, 112px); height: auto; flex: none; color: var(--accent); }
+.page-hero .icon { width: clamp(64px, 10vw, 112px); height: auto; flex: none; color: var(--brand); }
 .page-hero h1 { margin-bottom: 0.25em; }
 .pronunciation { font-size: 1.05rem; color: var(--muted); margin-bottom: 0.4rem; }
 .page-hero .lede { margin-top: 1rem; }
@@ -447,8 +442,6 @@ a:hover { text-decoration-thickness: 2px; }
   grid-template-columns: 1.6fr repeat(4, 1fr);
   gap: 2.5rem;
 }
-.site-footer .wordmark { color: var(--bg); }
-.site-footer .wordmark:hover { color: var(--accent-light); }
 .footer-blurb { margin-top: 0.75rem; color: var(--dark-muted); max-width: 18em; }
 .site-footer h2 {
   font-family: var(--sans);
@@ -466,7 +459,7 @@ a:hover { text-decoration-thickness: 2px; }
 .footer-bottom {
   margin-top: clamp(3rem, 6vw, 4.5rem);
   padding-top: 1.5rem;
-  border-top: 1px solid #2E2D2A;
+  border-top: 1px solid #2A2A44;
   color: var(--dark-muted);
   font-size: 0.88rem;
 }
