@@ -78,10 +78,10 @@ def page(body_class, inner):
 def product_icon(slug):
     """Return the inline SVG icon from the product page's hero."""
     src = (ROOT / f"{slug}.html").read_text(encoding="utf-8")
-    m = re.search(r'<div class="page-hero__top">.*?(<svg class="icon".*?</svg>)', src, re.S)
+    m = re.search(r'<div class="page-hero__top">.*?(<svg class="icon[^"]*".*?</svg>)', src, re.S)
     if not m:
         sys.exit(f"No hero icon found in {slug}.html")
-    return m.group(1).replace('class="icon" ', "")
+    return re.sub(r'class="icon[^"]*" ', "", m.group(1), count=1)
 
 
 def render(html_text, out_png):
