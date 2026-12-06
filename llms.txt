@@ -4,7 +4,7 @@
 
 ## Products
 
-- [Cuddle](https://ekatva.net/cuddle.html): Cuddle is a calm pregnancy companion and virtual doula app for Indian families, with week-by-week guidance, reminders, and health data stored in India. Coming soon.
+- [Cuddle](https://ekatva.net/cuddle.html): Cuddle is a calm, non-medical pregnancy companion and virtual doula app for Indian families, with weekly guidance, reminders, and health data stored in India. Coming soon.
 - [Asmité](https://ekatva.net/asmite.html): Decentralized identity and secure data storage. Your data is encrypted and stored in a location you choose, and secure aliases let you browse the web without revealing your true identity. In development.
 - [Spoke](https://ekatva.net/spoke.html): A Communication Platform as a Service (CPaaS) for seamless multichannel and omnichannel communication across SMS, email, chat, voice and social media. Start a conversation on one channel and continue on any other. Coming soon.
 - [Reticle](https://ekatva.net/reticle.html): An observability platform that unifies logs, traces and metrics, with simple dashboards and alerts that actually make sense. In private beta.
