@@ -1,449 +1,261 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galaxy - Universal Multiplatform App Store | Ekatva Software</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galaxy: Universal Multiplatform App Store | Ekatva</title>
+<meta name="description" content="Galaxy by Ekatva is a universal multiplatform app store: discover, install and manage apps from every major ecosystem across any device or platform.">
+<link rel="canonical" href="https://ekatva.net/galaxy.html">
+<meta name="theme-color" content="#FAF9F5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ekatva">
+<meta property="og:title" content="Galaxy: Universal Multiplatform App Store | Ekatva">
+<meta property="og:description" content="Galaxy by Ekatva is a universal multiplatform app store: discover, install and manage apps from every major ecosystem across any device or platform.">
+<meta property="og:url" content="https://ekatva.net/galaxy.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@koushikshettyN3">
+<meta name="twitter:title" content="Galaxy: Universal Multiplatform App Store | Ekatva">
+<meta name="twitter:description" content="Galaxy by Ekatva is a universal multiplatform app store: discover, install and manage apps from every major ecosystem across any device or platform.">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/js/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ekatva.net/galaxy.html#app",
+      "name": "Galaxy",
+      "description": "Galaxy is a universal multiplatform app store from Ekatva. It brings applications from all major platforms and ecosystems into one marketplace, so you can discover, install and manage apps across any device or platform, and developers can reach users everywhere from a single publishing point. Galaxy is currently in development.",
+      "url": "https://ekatva.net/galaxy.html",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://ekatva.net/#organization",
+        "name": "Ekatva",
+        "url": "https://ekatva.net"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://ekatva.net/#organization",
+        "name": "Ekatva",
+        "url": "https://ekatva.net"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ekatva.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Galaxy",
+          "item": "https://ekatva.net/galaxy.html"
         }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.6;
-            color: white;
-            background: #000000;
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Galaxy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Galaxy is a universal multiplatform app store from Ekatva that brings together applications from all ecosystems, so you can discover, install, and manage apps across any device or platform."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which platforms does Galaxy support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mobile (iOS App Store, Google Play Store, alternative Android stores), desktop (Microsoft Store, Mac App Store, Linux package managers such as apt, yum, snap and flatpak), web (Progressive Web Apps, browser extensions), enterprise (private app stores, corporate software repositories) and gaming (Steam, Epic Games Store, GOG and others)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Galaxy help developers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Galaxy provides a single publishing point to reach users across all major platforms, with a comprehensive SDK for distributing across all platforms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Galaxy work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Galaxy acts as an intelligent bridge between app stores and package managers, using compatibility layers and virtualization technology to run apps across platforms while maintaining security and performance standards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will Galaxy be available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Galaxy is currently in development. Email info@ekatva.net to join the beta program."
+          }
         }
-
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            background: rgba(0, 0, 0, 0.95);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid #333333;
-            z-index: 1000;
-            padding: 1rem 0;
-        }
-
-        nav .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        nav .logo {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: white;
-            text-decoration: none;
-        }
-
-        nav .logo .accent {
-            color: #333333;
-        }
-
-        nav .back-link {
-            color: white;
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
-        }
-
-        nav .back-link:hover {
-            color: #444444;
-        }
-
-        /* Hero Section */
-        .hero {
-            padding: 8rem 0 4rem;
-            background: linear-gradient(135deg, #333333 0%, #000000 100%);
-            color: white;
-            text-align: center;
-        }
-
-        .hero .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        .hero h1 {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-        }
-
-        .hero .subtitle {
-            font-size: 1.3rem;
-            opacity: 0.9;
-            margin-bottom: 3rem;
-            font-weight: 400;
-        }
-
-        /* Content Section */
-        .content {
-            padding: 6rem 0;
-            background: #111111;
-        }
-
-        .content .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-bottom: 4rem;
-        }
-
-        .feature-card {
-            background: #1a1a1a;
-            border-radius: 12px;
-            padding: 2rem;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-            border: 1px solid #333333;
-        }
-
-        .feature-card .icon {
-            width: 50px;
-            height: 50px;
-            background: linear-gradient(135deg, #333333, #000000);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1rem;
-            font-size: 1.2rem;
-            color: white;
-        }
-
-        .feature-card h3 {
-            font-size: 1.3rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            color: white;
-        }
-
-        .feature-card p {
-            color: white;
-            line-height: 1.6;
-        }
-
-        .main-content {
-            background: #1a1a1a;
-            border-radius: 12px;
-            padding: 3rem;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-            border: 1px solid #333333;
-        }
-
-        .main-content h2 {
-            font-size: 2rem;
-            font-weight: 600;
-            margin-bottom: 1.5rem;
-            color: white;
-        }
-
-        .main-content h3 {
-            font-size: 1.5rem;
-            font-weight: 600;
-            margin: 2rem 0 1rem;
-            color: white;
-        }
-
-        .main-content p {
-            color: white;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
-
-        .main-content ul {
-            color: white;
-            margin-bottom: 1.5rem;
-            padding-left: 1.5rem;
-        }
-
-        .main-content li {
-            margin-bottom: 0.5rem;
-        }
-
-        .highlight-box {
-            background: linear-gradient(135deg, #333333, #000000);
-            color: white;
-            padding: 2rem;
-            border-radius: 12px;
-            margin: 2rem 0;
-        }
-
-        .highlight-box h3 {
-            color: white;
-            margin-bottom: 1rem;
-        }
-
-        .highlight-box p {
-            color: rgba(255, 255, 255, 0.9);
-        }
-
-        .cta-section {
-            text-align: center;
-            margin-top: 3rem;
-            padding: 2rem;
-            background: #222222;
-            border-radius: 12px;
-        }
-
-        .cta-button {
-            display: inline-block;
-            padding: 1rem 2rem;
-            background: #333333;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(51, 51, 51, 0.4);
-        }
-
-        .cta-button:hover {
-            background: #444444;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(68, 68, 68, 0.6);
-        }
-
-        /* Footer */
-        footer {
-            background: #000000;
-            color: white;
-            padding: 4rem 0 2rem;
-        }
-
-        footer .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            text-align: center;
-        }
-
-        footer .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        footer .footer-section h3 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            color: #333333;
-        }
-
-        footer .footer-section p,
-        footer .footer-section a {
-            color: #e5e5e5;
-            text-decoration: none;
-            line-height: 1.6;
-        }
-
-        footer .footer-section a:hover {
-            color: #444444;
-        }
-
-        footer .social-links {
-            display: flex;
-            gap: 1rem;
-            justify-content: center;
-            margin-top: 1rem;
-        }
-
-        footer .social-links a {
-            padding: 0.5rem 1rem;
-            background: #333333;
-            border-radius: 8px;
-            transition: background 0.3s ease;
-        }
-
-        footer .social-links a:hover {
-            background: #444444;
-        }
-
-        footer .footer-bottom {
-            border-top: 1px solid #333333;
-            padding-top: 2rem;
-            text-align: center;
-            color: #999999;
-        }
-
-        footer .footer-bottom a {
-            color: #999999;
-            text-decoration: none;
-            margin: 0 1rem;
-        }
-
-        footer .footer-bottom a:hover {
-            color: #ff4500;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .hero .subtitle {
-                font-size: 1.1rem;
-            }
-
-            .features-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .main-content {
-                padding: 2rem;
-            }
-        }
-    </style>
+      ]
+    }
+  ]
+}
+</script>
 </head>
-
 <body>
-    <nav>
-        <div class="container">
-            <a href="index.html" class="logo">Ekatva <span class="accent">Software</span></a>
-            <a href="index.html" class="back-link">← Back to Home</a>
-        </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="index.html">Ekatva</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
     </nav>
-
-    <section class="hero">
-        <div class="container">
-            <h1>Galaxy</h1>
-            <p class="subtitle">Universal Multiplatform App Store</p>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="index.html#products">Products</a></li><li aria-current="page">Galaxy</li></ol></nav>
+      <div class="page-hero__top">
+        <div>
+          <p class="eyebrow">Distribution <span class="status">Coming soon</span></p>
+          <h1>Galaxy</h1>
+          <p class="lede">Universal Multiplatform App Store</p>
         </div>
-    </section>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.4"/><ellipse cx="12" cy="12" rx="10" ry="3.4" transform="rotate(-20 12 12)"/><path d="M19.5 3.2v2.6M18.2 4.5h2.6M4.5 18.4v2M3.5 19.4h2"/></svg>
+      </div>
+      <p class="answer">Galaxy is a universal multiplatform app store from Ekatva. It brings applications from all major platforms and ecosystems into one marketplace, so you can discover, install and manage apps across any device or platform, and developers can reach users everywhere from a single publishing point. Galaxy is currently in development.</p>
+    </div>
+  </section>
 
-    <section class="content">
-        <div class="container">
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="icon">🌍</div>
-                    <h3>Universal Access</h3>
-                    <p>Discover applications from all major platforms and ecosystems in one unified marketplace.</p>
-                </div>
+  <section class="section band" aria-labelledby="features-title">
+    <div class="container">
+      <h2 id="features-title" class="section-label">Features</h2>
+      <div class="feature-grid">
+      <div class="feature"><p class="num" aria-hidden="true">01</p><h3>Universal Access</h3><p>Discover applications from all major platforms and ecosystems in one unified marketplace.</p></div>
+      <div class="feature"><p class="num" aria-hidden="true">02</p><h3>Seamless Installation</h3><p>Install and manage apps across different platforms with a single click, regardless of your device.</p></div>
+      <div class="feature"><p class="num" aria-hidden="true">03</p><h3>Cross-Platform Sync</h3><p>Keep your apps synchronized across all your devices, from mobile to desktop to cloud environments.</p></div>
+      </div>
+    </div>
+  </section>
 
-                <div class="feature-card">
-                    <div class="icon">⚡</div>
-                    <h3>Seamless Installation</h3>
-                    <p>Install and manage apps across different platforms with a single click, regardless of your
-                        device.</p>
-                </div>
+  <article class="section">
+    <div class="container prose">
+<h2>The Future of App Distribution</h2>
+<p>Galaxy breaks down the barriers between different app ecosystems, creating a unified marketplace where users can discover, install, and manage applications across any platform or device.</p>
+<aside class="callout" aria-labelledby="why">
+  <h3 id="why">Why Galaxy?</h3>
+  <p>Today's app landscape is fragmented across multiple stores, platforms, and package managers. Galaxy brings them all together, providing developers with universal distribution and users with unprecedented choice and convenience.</p>
+</aside>
+<h3>Key Features</h3>
+<ul>
+  <li><strong>Multi-Platform Support:</strong> Access apps from iOS, Android, Windows, macOS, Linux, and web platforms</li>
+  <li><strong>Unified Search:</strong> Find apps across all ecosystems with a single search query</li>
+  <li><strong>Smart Recommendations:</strong> AI-powered suggestions based on your usage patterns and preferences</li>
+  <li><strong>Secure Distribution:</strong> Advanced security scanning and verification for all applications</li>
+  <li><strong>Developer Tools:</strong> Comprehensive SDK for developers to distribute across all platforms</li>
+  <li><strong>Cloud Integration:</strong> Seamless integration with cloud services and enterprise environments</li>
+</ul>
+<h3>How It Works</h3>
+<p>Galaxy acts as an intelligent bridge between different app stores and package managers. Using advanced compatibility layers and virtualization technology, we enable apps to run seamlessly across platforms while maintaining security and performance standards.</p>
+<p>For developers, Galaxy provides a single publishing point to reach users across all major platforms. For users, it creates a unified experience for discovering and managing applications regardless of their source platform.</p>
+<h3>Platform Support</h3>
+<ul>
+  <li><strong>Mobile:</strong> iOS App Store, Google Play Store, alternative Android stores</li>
+  <li><strong>Desktop:</strong> Microsoft Store, Mac App Store, Linux package managers (apt, yum, snap, flatpak)</li>
+  <li><strong>Web:</strong> Progressive Web Apps, browser extensions</li>
+  <li><strong>Enterprise:</strong> Private app stores, corporate software repositories</li>
+  <li><strong>Gaming:</strong> Steam, Epic Games Store, GOG, and other gaming platforms</li>
+</ul>
+    </div>
+  </article>
 
-                <div class="feature-card">
-                    <div class="icon">🔄</div>
-                    <h3>Cross-Platform Sync</h3>
-                    <p>Keep your apps synchronized across all your devices, from mobile to desktop to cloud
-                        environments.</p>
-                </div>
-            </div>
+  <section class="section band" aria-labelledby="faq-title">
+    <div class="container faq">
+      <h2 id="faq-title">Frequently asked questions</h2>
+    <div class="faq-item"><h3>What is Galaxy?</h3><p>Galaxy is a universal multiplatform app store from Ekatva that brings together applications from all ecosystems, so you can discover, install, and manage apps across any device or platform.</p></div>
+    <div class="faq-item"><h3>Which platforms does Galaxy support?</h3><p>Mobile (iOS App Store, Google Play Store, alternative Android stores), desktop (Microsoft Store, Mac App Store, Linux package managers such as apt, yum, snap and flatpak), web (Progressive Web Apps, browser extensions), enterprise (private app stores, corporate software repositories) and gaming (Steam, Epic Games Store, GOG and others).</p></div>
+    <div class="faq-item"><h3>How does Galaxy help developers?</h3><p>Galaxy provides a single publishing point to reach users across all major platforms, with a comprehensive SDK for distributing across all platforms.</p></div>
+    <div class="faq-item"><h3>How does Galaxy work?</h3><p>Galaxy acts as an intelligent bridge between app stores and package managers, using compatibility layers and virtualization technology to run apps across platforms while maintaining security and performance standards.</p></div>
+    <div class="faq-item"><h3>When will Galaxy be available?</h3><p>Galaxy is currently in development. Email info@ekatva.net to join the beta program.</p></div>
+    </div>
+  </section>
 
-            <div class="main-content">
-                <h2>The Future of App Distribution</h2>
-
-                <p>Galaxy breaks down the barriers between different app ecosystems, creating a unified marketplace
-                    where users can discover, install, and manage applications across any platform or device.</p>
-
-                <div class="highlight-box">
-                    <h3>Why Galaxy?</h3>
-                    <p>Today's app landscape is fragmented across multiple stores, platforms, and package managers.
-                        Galaxy brings them all together, providing developers with universal distribution and users
-                        with unprecedented choice and convenience.</p>
-                </div>
-
-                <h3>Key Features</h3>
-                <ul>
-                    <li><strong>Multi-Platform Support:</strong> Access apps from iOS, Android, Windows, macOS, Linux,
-                        and web platforms</li>
-                    <li><strong>Unified Search:</strong> Find apps across all ecosystems with a single search query</li>
-                    <li><strong>Smart Recommendations:</strong> AI-powered suggestions based on your usage patterns and
-                        preferences</li>
-                    <li><strong>Secure Distribution:</strong> Advanced security scanning and verification for all
-                        applications</li>
-                    <li><strong>Developer Tools:</strong> Comprehensive SDK for developers to distribute across all
-                        platforms</li>
-                    <li><strong>Cloud Integration:</strong> Seamless integration with cloud services and enterprise
-                        environments</li>
-                </ul>
-
-                <h3>How It Works</h3>
-                <p>Galaxy acts as an intelligent bridge between different app stores and package managers. Using
-                    advanced
-                    compatibility layers and virtualization technology, we enable apps to run seamlessly across
-                    platforms
-                    while maintaining security and performance standards.</p>
-
-                <p>For developers, Galaxy provides a single publishing point to reach users across all major platforms.
-                    For users, it creates a unified experience for discovering and managing applications regardless of
-                    their source platform.</p>
-
-                <h3>Platform Support</h3>
-                <ul>
-                    <li><strong>Mobile:</strong> iOS App Store, Google Play Store, alternative Android stores</li>
-                    <li><strong>Desktop:</strong> Microsoft Store, Mac App Store, Linux package managers (apt, yum,
-                        snap, flatpak)</li>
-                    <li><strong>Web:</strong> Progressive Web Apps, browser extensions</li>
-                    <li><strong>Enterprise:</strong> Private app stores, corporate software repositories</li>
-                    <li><strong>Gaming:</strong> Steam, Epic Games Store, GOG, and other gaming platforms</li>
-                </ul>
-
-                <div class="cta-section">
-                    <h3>Coming Soon</h3>
-                    <p>Galaxy is currently in development. Join our beta program to be among the first to experience
-                        the future of app distribution!</p>
-                    <a href="mailto:info@ekatva.net" class="cta-button">Join Beta Program</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Contact</h3>
-                    <p>Email: <a href="mailto:info@ekatva.net">info@ekatva.net</a></p>
-                    <p>Questions about Galaxy? We'd love to hear from you.</p>
-                </div>
-
-                <div class="footer-section">
-                    <h3>Follow Development</h3>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/koushik-shetty" target="_blank">LinkedIn</a>
-                        <a href="https://github.com/koushik-shetty" target="_blank">GitHub</a>
-                        <a href="https://twitter.com/koushikshettyN3" target="_blank">Twitter</a>
-                        <a href="https://www.youtube.com/@EkatvaSoftware" target="_blank">YouTube</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2025 Ekatva Software. All rights reserved.</p>
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms of Service</a>
-            </div>
-        </div>
-    </footer>
+  <section class="cta-band" id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title">Coming Soon</h2>
+      <p>Galaxy is currently in development. Join our beta program to be among the first to experience the future of app distribution!</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:info@ekatva.net?subject=Galaxy">Join the Galaxy beta program</a>
+        <a class="btn btn-secondary" href="index.html#products">See all products</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="wordmark" href="index.html">Ekatva</a>
+        <p class="footer-blurb">Software for health, identity, communication, observability and app distribution.</p>
+      </div>
+      <nav aria-labelledby="f-products">
+        <h2 id="f-products">Products</h2>
+        <ul>
+          <li><a href="cuddle.html">Cuddle</a><span class="status">Coming soon</span></li>
+          <li><a href="asmite.html">Asmité</a><span class="status">Coming soon</span></li>
+          <li><a href="spoke.html">Spoke</a><span class="status">Coming soon</span></li>
+          <li><a href="reticle.html">Reticle</a><span class="status">Coming soon</span></li>
+          <li><a href="galaxy.html">Galaxy</a><span class="status">Coming soon</span></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-company">
+        <h2 id="f-company">Company</h2>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="mailto:info@ekatva.net">info@ekatva.net</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-legal">
+        <h2 id="f-legal">Legal</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-social">
+        <h2 id="f-social">Social</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/koushik-shetty" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/koushik-shetty" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://twitter.com/koushikshettyN3" target="_blank" rel="noopener noreferrer">Twitter<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/@EkatvaSoftware" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ekatva. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
 </body>
-
 </html>

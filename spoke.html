@@ -1,490 +1,257 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spoke - Multichannel Communication Platform | Ekatva Software</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            /* Color Variables - Black Theme */
-            --primary-bg: #000000;
-            --secondary-bg: #111111;
-            --card-bg: #1a1a1a;
-            --card-bg-hover: #222222;
-            --footer-bg: #000000;
-            --accent-color: #333333;
-            --accent-hover: #444444;
-            --accent-dark: #1a1a1a;
-
-            /* Text Colors */
-            --text-primary: #ffffff;
-            --text-secondary: #e5e5e5;
-            --text-tertiary: #d1d5db;
-            --text-muted: #999999;
-
-            /* Border Colors */
-            --border-primary: #333333;
-            --border-secondary: #444444;
-
-            /* Shadow Colors */
-            --shadow-light: rgba(0, 0, 0, 0.2);
-            --shadow-medium: rgba(0, 0, 0, 0.4);
-            --shadow-dark: rgba(0, 0, 0, 0.6);
-
-            /* Accent Shadows */
-            --accent-shadow: rgba(51, 51, 51, 0.4);
-            --accent-shadow-hover: rgba(68, 68, 68, 0.6);
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spoke: Multichannel and Omnichannel Communication Platform (CPaaS) | Ekatva</title>
+<meta name="description" content="Spoke by Ekatva is a CPaaS that unifies SMS, email, chat, voice and social media, so conversations can start on one channel and continue on any other.">
+<link rel="canonical" href="https://ekatva.net/spoke.html">
+<meta name="theme-color" content="#FAF9F5">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ekatva">
+<meta property="og:title" content="Spoke: Multichannel and Omnichannel Communication Platform (CPaaS) | Ekatva">
+<meta property="og:description" content="Spoke by Ekatva is a CPaaS that unifies SMS, email, chat, voice and social media, so conversations can start on one channel and continue on any other.">
+<meta property="og:url" content="https://ekatva.net/spoke.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@koushikshettyN3">
+<meta name="twitter:title" content="Spoke: Multichannel and Omnichannel Communication Platform (CPaaS) | Ekatva">
+<meta name="twitter:description" content="Spoke by Ekatva is a CPaaS that unifies SMS, email, chat, voice and social media, so conversations can start on one channel and continue on any other.">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/js/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ekatva.net/spoke.html#app",
+      "name": "Spoke",
+      "description": "Spoke is a Communication Platform as a Service (CPaaS) from Ekatva. It connects conversations across SMS, email, chat, voice and social media channels in one platform, so a conversation can start on one channel and continue on any other without losing context or history.",
+      "url": "https://ekatva.net/spoke.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://ekatva.net/#organization",
+        "name": "Ekatva",
+        "url": "https://ekatva.net"
+      },
+      "author": {
+        "@type": "Organization",
+        "@id": "https://ekatva.net/#organization",
+        "name": "Ekatva",
+        "url": "https://ekatva.net"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ekatva.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spoke",
+          "item": "https://ekatva.net/spoke.html"
         }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Spoke?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spoke is a Communication Platform as a Service (CPaaS) from Ekatva that breaks down the barriers between communication channels, providing a seamless multichannel and omnichannel communication experience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which channels does Spoke support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spoke integrates with SMS, email, WhatsApp, Telegram, Slack, Discord, and more, including chat, voice and social media channels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a conversation move between channels?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can start a conversation on one channel and seamlessly continue on another without losing context or history."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Spoke work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spoke acts as a central hub that connects to communication platforms through APIs and webhooks. Messages received on any connected channel are processed, analyzed for context, and made available across all other connected channels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Spoke be used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Customer support across all channels, team collaboration across platforms, and unifying your personal communications so you never miss an important message."
+          }
         }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.6;
-            color: var(--text-secondary);
-            background: var(--primary-bg);
-        }
-
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            background: rgba(204, 204, 204, 0.95);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid #555;
-            z-index: 1000;
-            padding: 1rem 0;
-        }
-
-        nav .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        nav .logo {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--text-primary);
-            text-decoration: none;
-        }
-
-        nav .logo .accent {
-            color: var(--accent-color);
-        }
-
-        nav .back-link {
-            color: var(--text-primary);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
-        }
-
-        nav .back-link:hover {
-            color: var(--accent-hover);
-        }
-
-        /* Hero Section */
-        .hero {
-            padding: 8rem 0 4rem;
-            background: linear-gradient(135deg, var(--accent-color) 0%, var(--primary-bg) 100%);
-            color: var(--text-primary);
-            text-align: center;
-        }
-
-        .hero .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        .hero h1 {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-        }
-
-        .hero .subtitle {
-            font-size: 1.3rem;
-            opacity: 0.9;
-            margin-bottom: 3rem;
-            font-weight: 400;
-        }
-
-        /* Content Section */
-        .content {
-            padding: 6rem 0;
-            background: var(--secondary-bg);
-        }
-
-        .content .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-bottom: 4rem;
-        }
-
-        .feature-card {
-            background: var(--card-bg);
-            border-radius: 12px;
-            padding: 2rem;
-            box-shadow: 0 2px 10px var(--shadow-medium);
-            border: 1px solid var(--border-primary);
-        }
-
-        .feature-card .icon {
-            width: 50px;
-            height: 50px;
-            background: linear-gradient(135deg, var(--accent-color), var(--primary-bg));
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 1rem;
-            font-size: 1.2rem;
-            color: var(--text-primary);
-        }
-
-        .feature-card h3 {
-            font-size: 1.3rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            color: var(--text-primary);
-        }
-
-        .feature-card p {
-            color: var(--text-secondary);
-            line-height: 1.6;
-        }
-
-        .main-content {
-            background: var(--card-bg);
-            border-radius: 12px;
-            padding: 3rem;
-            box-shadow: 0 2px 10px var(--shadow-medium);
-            border: 1px solid var(--border-primary);
-        }
-
-        .main-content h2 {
-            font-size: 2rem;
-            font-weight: 600;
-            margin-bottom: 1.5rem;
-            color: var(--text-primary);
-        }
-
-        .main-content h3 {
-            font-size: 1.5rem;
-            font-weight: 600;
-            margin: 2rem 0 1rem;
-            color: var(--text-primary);
-        }
-
-        .main-content p {
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
-
-        .main-content ul {
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-            padding-left: 1.5rem;
-        }
-
-        .main-content li {
-            margin-bottom: 0.5rem;
-        }
-
-        .highlight-box {
-            background: linear-gradient(135deg, var(--accent-color), var(--primary-bg));
-            color: var(--text-primary);
-            padding: 2rem;
-            border-radius: 12px;
-            margin: 2rem 0;
-        }
-
-        .highlight-box h3 {
-            color: var(--text-primary);
-            margin-bottom: 1rem;
-        }
-
-        .highlight-box p {
-            color: rgba(255, 255, 255, 0.9);
-        }
-
-        .cta-section {
-            text-align: center;
-            margin-top: 3rem;
-            padding: 2rem;
-            background: var(--card-bg-hover);
-            border-radius: 12px;
-            border: 1px solid var(--border-primary);
-        }
-
-        .cta-section h3 {
-            color: var(--text-primary);
-            margin-bottom: 1rem;
-        }
-
-        .cta-section p {
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-        }
-
-        .cta-button {
-            display: inline-block;
-            padding: 1rem 2rem;
-            background: var(--accent-color);
-            color: var(--text-primary);
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px var(--accent-shadow);
-        }
-
-        .cta-button:hover {
-            background: var(--accent-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px var(--accent-shadow-hover);
-        }
-
-        /* Footer */
-        footer {
-            background: var(--footer-bg);
-            color: var(--text-primary);
-            padding: 4rem 0 2rem;
-        }
-
-        footer .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            text-align: center;
-        }
-
-        footer .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        footer .footer-section h3 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            color: var(--accent-color);
-        }
-
-        footer .footer-section p,
-        footer .footer-section a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            line-height: 1.6;
-        }
-
-        footer .footer-section a:hover {
-            color: var(--accent-hover);
-        }
-
-        footer .social-links {
-            display: flex;
-            gap: 1rem;
-            justify-content: center;
-            margin-top: 1rem;
-        }
-
-        footer .social-links a {
-            padding: 0.5rem 1rem;
-            background: var(--border-primary);
-            border-radius: 8px;
-            transition: background 0.3s ease;
-        }
-
-        footer .social-links a:hover {
-            background: var(--accent-hover);
-        }
-
-        footer .footer-bottom {
-            border-top: 1px solid var(--border-primary);
-            padding-top: 2rem;
-            text-align: center;
-            color: var(--text-muted);
-        }
-
-        footer .footer-bottom a {
-            color: var(--text-muted);
-            text-decoration: none;
-            margin: 0 1rem;
-        }
-
-        footer .footer-bottom a:hover {
-            color: var(--accent-hover);
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .hero .subtitle {
-                font-size: 1.1rem;
-            }
-
-            .features-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .main-content {
-                padding: 2rem;
-            }
-        }
-    </style>
+      ]
+    }
+  ]
+}
+</script>
 </head>
-
 <body>
-    <nav>
-        <div class="container">
-            <a href="index.html" class="logo">Ekatva <span class="accent">Software</span></a>
-            <a href="index.html" class="back-link">← Back to Home</a>
-        </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="index.html">Ekatva</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
     </nav>
-
-    <section class="hero">
-        <div class="container">
-            <h1>Spoke</h1>
-            <p class="subtitle">Seamless Multichannel & Omnichannel Communication Platform</p>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="index.html#products">Products</a></li><li aria-current="page">Spoke</li></ol></nav>
+      <div class="page-hero__top">
+        <div>
+          <p class="eyebrow">Communication <span class="status">Coming soon</span></p>
+          <h1>Spoke</h1>
+          <p class="lede">Seamless Multichannel &amp; Omnichannel Communication Platform</p>
         </div>
-    </section>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 3v7M12 14v7M3 12h7M14 12h7M5.6 5.6l5 5M13.4 13.4l5 5M18.4 5.6l-5 5M10.6 13.4l-5 5"/></svg>
+      </div>
+      <p class="answer">Spoke is a Communication Platform as a Service (CPaaS) from Ekatva. It connects conversations across SMS, email, chat, voice and social media channels in one platform, so a conversation can start on one channel and continue on any other without losing context or history.</p>
+    </div>
+  </section>
 
-    <section class="content">
-        <div class="container">
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="icon">💬</div>
-                    <h3>Unified Messaging</h3>
-                    <p>Connect conversations across SMS, email, chat, voice, and social media channels in one unified
-                        platform.</p>
-                </div>
+  <section class="section band" aria-labelledby="features-title">
+    <div class="container">
+      <h2 id="features-title" class="section-label">Features</h2>
+      <div class="feature-grid">
+      <div class="feature"><p class="num" aria-hidden="true">01</p><h3>Unified Messaging</h3><p>Connect conversations across SMS, email, chat, voice, and social media channels in one unified platform.</p></div>
+      <div class="feature"><p class="num" aria-hidden="true">02</p><h3>Channel Switching</h3><p>Start a conversation on one channel and seamlessly continue on another without losing context or history.</p></div>
+      <div class="feature"><p class="num" aria-hidden="true">03</p><h3>Real-time Sync</h3><p>All communications are synchronized in real-time across platforms, ensuring no message is missed.</p></div>
+      </div>
+    </div>
+  </section>
 
-                <div class="feature-card">
-                    <div class="icon">🔄</div>
-                    <h3>Channel Switching</h3>
-                    <p>Start a conversation on one channel and seamlessly continue on another without losing context or
-                        history.</p>
-                </div>
+  <article class="section">
+    <div class="container prose">
+<h2>Communication Platform as a Service (CPaaS)</h2>
+<p>Spoke revolutionizes how businesses and individuals communicate by providing a comprehensive Communication Platform as a Service (CPaaS) that breaks down the barriers between different communication channels.</p>
+<aside class="callout" aria-labelledby="why">
+  <h3 id="why">Why Spoke?</h3>
+  <p>In today's digital world, people communicate across multiple platforms - SMS, email, social media, voice calls, and messaging apps. Spoke ensures you never miss a conversation by creating a unified communication experience that spans all channels.</p>
+</aside>
+<h3>Key Features</h3>
+<ul>
+  <li><strong>Multichannel Support:</strong> Integrate with SMS, email, WhatsApp, Telegram, Slack, Discord, and more</li>
+  <li><strong>Omnichannel Experience:</strong> Seamlessly switch between channels mid-conversation</li>
+  <li><strong>Smart Routing:</strong> Automatically route messages to the most appropriate channel</li>
+  <li><strong>Context Preservation:</strong> Maintain conversation history and context across all channels</li>
+  <li><strong>API-First Design:</strong> Easy integration with existing systems and workflows</li>
+  <li><strong>Analytics &amp; Insights:</strong> Track communication patterns and optimize engagement</li>
+</ul>
+<h3>Use Cases</h3>
+<p><strong>Customer Support:</strong> Provide seamless customer service across all communication channels, allowing customers to reach out via their preferred method and continue conversations on any other channel.</p>
+<p><strong>Team Collaboration:</strong> Enable teams to communicate effectively across different platforms while maintaining project context and reducing communication silos.</p>
+<p><strong>Personal Communication:</strong> Unify your personal communications across all platforms, ensuring you never miss important messages regardless of where they come from.</p>
+<h3>How It Works</h3>
+<p>Spoke acts as a central hub that connects to various communication platforms through APIs and webhooks. When a message is received on any connected channel, it's processed, analyzed for context, and made available across all other connected channels.</p>
+<p>Users can respond from any channel, and Spoke ensures the message is delivered through the most appropriate medium, maintaining conversation continuity and context throughout the entire interaction.</p>
+    </div>
+  </article>
 
-                <div class="feature-card">
-                    <div class="icon">⚡</div>
-                    <h3>Real-time Sync</h3>
-                    <p>All communications are synchronized in real-time across platforms, ensuring no message is missed.
-                    </p>
-                </div>
-            </div>
+  <section class="section band" aria-labelledby="faq-title">
+    <div class="container faq">
+      <h2 id="faq-title">Frequently asked questions</h2>
+    <div class="faq-item"><h3>What is Spoke?</h3><p>Spoke is a Communication Platform as a Service (CPaaS) from Ekatva that breaks down the barriers between communication channels, providing a seamless multichannel and omnichannel communication experience.</p></div>
+    <div class="faq-item"><h3>Which channels does Spoke support?</h3><p>Spoke integrates with SMS, email, WhatsApp, Telegram, Slack, Discord, and more, including chat, voice and social media channels.</p></div>
+    <div class="faq-item"><h3>Can a conversation move between channels?</h3><p>Yes. You can start a conversation on one channel and seamlessly continue on another without losing context or history.</p></div>
+    <div class="faq-item"><h3>How does Spoke work?</h3><p>Spoke acts as a central hub that connects to communication platforms through APIs and webhooks. Messages received on any connected channel are processed, analyzed for context, and made available across all other connected channels.</p></div>
+    <div class="faq-item"><h3>What can Spoke be used for?</h3><p>Customer support across all channels, team collaboration across platforms, and unifying your personal communications so you never miss an important message.</p></div>
+    </div>
+  </section>
 
-            <div class="main-content">
-                <h2>Communication Platform as a Service (CPaaS)</h2>
-
-                <p>Spoke revolutionizes how businesses and individuals communicate by providing a comprehensive
-                    Communication Platform as a Service (CPaaS) that breaks down the barriers between different
-                    communication channels.</p>
-
-                <div class="highlight-box">
-                    <h3>Why Spoke?</h3>
-                    <p>In today's digital world, people communicate across multiple platforms - SMS, email, social
-                        media, voice calls, and messaging apps. Spoke ensures you never miss a conversation by creating
-                        a unified communication experience that spans all channels.</p>
-                </div>
-
-                <h3>Key Features</h3>
-                <ul>
-                    <li><strong>Multichannel Support:</strong> Integrate with SMS, email, WhatsApp, Telegram, Slack,
-                        Discord, and more</li>
-                    <li><strong>Omnichannel Experience:</strong> Seamlessly switch between channels mid-conversation
-                    </li>
-                    <li><strong>Smart Routing:</strong> Automatically route messages to the most appropriate channel
-                    </li>
-                    <li><strong>Context Preservation:</strong> Maintain conversation history and context across all
-                        channels</li>
-                    <li><strong>API-First Design:</strong> Easy integration with existing systems and workflows</li>
-                    <li><strong>Analytics & Insights:</strong> Track communication patterns and optimize engagement</li>
-                </ul>
-
-                <h3>Use Cases</h3>
-                <p><strong>Customer Support:</strong> Provide seamless customer service across all communication
-                    channels, allowing customers to reach out via their preferred method and continue conversations on
-                    any other channel.</p>
-
-                <p><strong>Team Collaboration:</strong> Enable teams to communicate effectively across different
-                    platforms while maintaining project context and reducing communication silos.</p>
-
-                <p><strong>Personal Communication:</strong> Unify your personal communications across all platforms,
-                    ensuring you never miss important messages regardless of where they come from.</p>
-
-                <h3>How It Works</h3>
-                <p>Spoke acts as a central hub that connects to various communication platforms through APIs and
-                    webhooks. When a message is received on any connected channel, it's processed, analyzed for context,
-                    and made available across all other connected channels.</p>
-
-                <p>Users can respond from any channel, and Spoke ensures the message is delivered through the most
-                    appropriate medium, maintaining conversation continuity and context throughout the entire
-                    interaction.</p>
-
-                <div class="cta-section">
-                    <h3>Transform Your Communication</h3>
-                    <p>Ready to break down communication barriers and create seamless multichannel experiences?</p>
-                    <a href="mailto:info@ekatva.net" class="cta-button">Get Started with Spoke</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Contact</h3>
-                    <p>Email: <a href="mailto:info@ekatva.net">info@ekatva.net</a></p>
-                    <p>Questions about Spoke? We'd love to hear from you.</p>
-                </div>
-
-                <div class="footer-section">
-                    <h3>Follow Development</h3>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/koushik-shetty" target="_blank">LinkedIn</a>
-                        <a href="https://github.com/koushik-shetty" target="_blank">GitHub</a>
-                        <a href="https://twitter.com/koushikshettyN3" target="_blank">Twitter</a>
-                        <a href="https://www.youtube.com/@EkatvaSoftware" target="_blank">YouTube</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2025 Ekatva Software. All rights reserved.</p>
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms of Service</a>
-            </div>
-        </div>
-    </footer>
+  <section class="cta-band" id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <h2 id="cta-title">Transform Your Communication</h2>
+      <p>Ready to break down communication barriers and create seamless multichannel experiences?</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:info@ekatva.net?subject=Spoke">Get started with Spoke</a>
+        <a class="btn btn-secondary" href="index.html#products">See all products</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="wordmark" href="index.html">Ekatva</a>
+        <p class="footer-blurb">Software for health, identity, communication, observability and app distribution.</p>
+      </div>
+      <nav aria-labelledby="f-products">
+        <h2 id="f-products">Products</h2>
+        <ul>
+          <li><a href="cuddle.html">Cuddle</a><span class="status">Coming soon</span></li>
+          <li><a href="asmite.html">Asmité</a><span class="status">Coming soon</span></li>
+          <li><a href="spoke.html">Spoke</a><span class="status">Coming soon</span></li>
+          <li><a href="reticle.html">Reticle</a><span class="status">Coming soon</span></li>
+          <li><a href="galaxy.html">Galaxy</a><span class="status">Coming soon</span></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-company">
+        <h2 id="f-company">Company</h2>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="mailto:info@ekatva.net">info@ekatva.net</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-legal">
+        <h2 id="f-legal">Legal</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-social">
+        <h2 id="f-social">Social</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/koushik-shetty" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/koushik-shetty" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://twitter.com/koushikshettyN3" target="_blank" rel="noopener noreferrer">Twitter<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.youtube.com/@EkatvaSoftware" target="_blank" rel="noopener noreferrer">YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ekatva. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
 </body>
-
 </html>
