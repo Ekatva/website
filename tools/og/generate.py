@@ -23,7 +23,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 # name -> (product page, category, tagline for the image, coming soon?)
 PRODUCTS = {
-    "cuddle":  ("Cuddle",  "Health",        "Calm, weekly pregnancy support.",                   True),
+    "cuddle":  ("Cuddle",  "Health",        "The pregnancy app built for both parents.",         True),
     "asmite":  ("Asmité",  "Identity",      "Decentralized identity and secure data storage.",   True),
     "spoke":   ("Spoke",   "Communication", "Seamless multichannel communication.",              True),
     "reticle": ("Reticle", "Observability", "Unified logs, traces and metrics.",                 True),
