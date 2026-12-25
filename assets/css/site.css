@@ -337,6 +337,8 @@ a:hover { text-decoration-thickness: 2px; }
 .page-hero h1 { margin-bottom: 0.25em; }
 .pronunciation { font-size: 1.05rem; color: var(--muted); margin-bottom: 0.4rem; }
 .page-hero .lede { margin-top: 1rem; }
+.page-hero .lede:has(+ .lede-support) { margin-bottom: 0.4rem; }
+.page-hero .lede-support { margin: 0; font-size: 0.95rem; color: var(--muted); }
 .answer {
   font-family: var(--serif);
   font-size: clamp(1.25rem, 2.2vw, 1.6rem);
