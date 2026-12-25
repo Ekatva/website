@@ -23,11 +23,15 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 # name -> (product page, category, tagline for the image, coming soon?)
 PRODUCTS = {
-    "ninewalk": ("Ninewalk", "Health",      "The pregnancy app built for both parents.",         True),
+    "ninewalk": ("Ninewalk", "Health",      "Nine months. Every step, together.",                True),
     "asmite":  ("Asmité",  "Identity",      "Decentralized identity and secure data storage.",   True),
     "spoke":   ("Spoke",   "Communication", "Seamless multichannel communication.",              True),
     "reticle": ("Reticle", "Observability", "Unified logs, traces and metrics.",                 True),
     "galaxy":  ("Galaxy",  "Distribution",  "A universal multiplatform app store.",              True),
+}
+# name -> smaller line under the tagline (optional)
+SUPPORT = {
+    "ninewalk": "The pregnancy app built for both parents.",
 }
 HOME_HEADLINE = "Software centered on you."
 HOME_LINE = "Health, identity, communication, observability and app distribution."
@@ -58,6 +62,7 @@ h1 { font-family: "Source Serif 4", Georgia, serif; font-weight: 400;
 .home h1 { font-size: 92px; line-height: 1.05; }
 .tagline { margin-top: 22px; font-size: 38px; line-height: 1.25; color: #5B5A66; }
 .home .tagline { font-size: 30px; }
+.support { margin-top: 14px; font-size: 27px; line-height: 1.3; color: #5B5A66; }
 .icon { width: 250px; height: 250px; color: #E8743B; flex: none; }
 .icon svg { width: 100%; height: 100%; }
 .foot { display: flex; justify-content: space-between; align-items: center;
@@ -107,10 +112,11 @@ def main():
 
     for slug, (name, category, tagline, soon) in PRODUCTS.items():
         pill = '<span class="pill">Coming soon</span>' if soon else ""
+        support = f'<p class="support">{html.escape(SUPPORT[slug])}</p>' if slug in SUPPORT else ""
         inner = f"""<div class="main"><div class="text">
 <p class="meta"><span>{html.escape(category)}</span>{pill}</p>
 <h1>{html.escape(name)}</h1>
-<p class="tagline">{html.escape(tagline)}</p></div>
+<p class="tagline">{html.escape(tagline)}</p>{support}</div>
 <div class="icon">{product_icon(slug)}</div></div>"""
         render(page("product", inner), OUT / f"{slug}.png")
 
